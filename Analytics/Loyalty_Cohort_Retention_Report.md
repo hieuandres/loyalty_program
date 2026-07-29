@@ -1,8 +1,6 @@
 # Loyalty Program Cohort Retention Analysis Report
 
 **Period:** Week 01 (01/01) – Week 13 (26/03)  
-**Analyst:** Data Analyst  
-**Date:** July 2026  
 **Segmentation:** Old customers (joined before 2022) vs New customers (joined after 2022)
 
 ---
@@ -173,19 +171,6 @@ Từ W+6 trở đi, Old duy trì khoảng **27–28%**, New chỉ còn **~11%** 
 | **P0** | A/B test incentive mạnh hơn cho New user trong 14 ngày đầu | Giảm early churn |
 | **P1** | Phân tích sâu segment “loyal core” của Old (RFM, điểm tích lũy, category) | Định nghĩa rõ high-value segment để nurture |
 | **P1** | Re-engagement campaign cho New đã churn sau W+2 | Thử recovery một phần |
-| **P2** | Kiểm tra logic retention của cohort W01 | Đảm bảo data quality |
-| **P2** | Xây dựng leading indicator dashboard (W+1, W+2 by segment) theo dõi realtime | Phát hiện sớm suy giảm |
 
 ---
 
-## 7. Appendix – Methodology Notes
-
-- **Cohort definition:** Tuần khách hàng bắt đầu tham gia chương trình Loyalty.
-- **Segmentation:** `new_customer_after_2022 = 0` (Old) / `1` (New).
-- **Retention metric:** Tỷ lệ KH vẫn còn active trong chương trình tại tuần W+n so với số lượng join tại W+0.
-- **Weighted average:** Trung bình retention có trọng số theo cohort size để phản ánh đúng impact tổng thể.
-- **Data period:** 13 tuần (W01 01/01 – W13 26/03). Các cohort gần cuối có ít điểm quan sát hơn → retention dài hạn chỉ tin cậy với cohort sớm (W01–W06).
-
----
-
-*Report generated for internal use. Charts and tables based on provided cohort retention extract.*
