@@ -32,7 +32,7 @@ Trong giai đoạn quan sát, **3.358 khách hàng** đã tham gia chương trì
 ### 2.1 Cohort theo tuần
 
 ![Cohort Size](Xef3e.png)
-- **W01** là tuần launch với volume giảm đột biến (100% => 27%) và duy trì khá ổn định từ 19% đến 29% trong các week tiếp theo
+- Tuần thứ 2 (index = 1) là tuần launch với volume giảm đột biến (100% => 27%) và duy trì khá ổn định từ 19% đến 29% trong các week tiếp theo
 
 ![Cohort Size](chart1_cohort_size.png)
 
