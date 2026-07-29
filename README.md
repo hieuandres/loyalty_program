@@ -69,7 +69,7 @@ Analytics & Reporting
 ### Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/payment-analytics.git
+git clone https://github.com/hieuandres/payment-analytics.git
 cd payment-analytics
 ```
 
@@ -173,17 +173,3 @@ Example models:
 
 ---
 
-## Future Improvements
-
-* Add fact tables
-* Implement dbt tests
-* Add snapshots
-* Generate dbt documentation
-* Integrate Apache Airflow for orchestration
-* Deploy to cloud data warehouse
-
----
-
-## License
-
-This project is intended for educational and portfolio purposes.
