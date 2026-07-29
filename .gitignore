@@ -1,0 +1,28 @@
+target/
+dbt_packages/
+logs/
+.env
+.env.*
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+*.log
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Nếu có nested project
+payment-analytics/.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
