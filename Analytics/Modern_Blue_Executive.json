@@ -1,0 +1,97 @@
+{
+  "name": "Modern Blue Executive",
+  "dataColors": [
+    "#1A73B2",
+    "#74AAD8",
+    "#C7DDEF",
+    "#B2D6B1",
+    "#5B9BD5",
+    "#A6C8E5",
+    "#8FB9E0",
+    "#DFDFDF"
+  ],
+
+  "background":"#D7E9F5",
+  "foreground":"#333333",
+  "tableAccent":"#1A73B2",
+
+  "visualStyles":{
+
+    "*":{
+      "*":{
+        "title":[
+          {
+            "show":true,
+            "fontFamily":"Segoe UI",
+            "fontSize":14,
+            "color":{"solid":{"color":"#1A73B2"}}
+          }
+        ],
+
+        "background":[
+          {
+            "show":true,
+            "color":{"solid":{"color":"#FFFFFF"}},
+            "transparency":0
+          }
+        ],
+
+        "border":[
+          {
+            "show":true,
+            "color":{"solid":{"color":"#DFDFDF"}},
+            "radius":18
+          }
+        ]
+      }
+    },
+
+    "card":{
+      "*":{
+        "labels":[
+          {
+            "color":{"solid":{"color":"#1A73B2"}},
+            "fontSize":22,
+            "fontFamily":"Segoe UI Semibold"
+          }
+        ],
+
+        "categoryLabels":[
+          {
+            "color":{"solid":{"color":"#555555"}},
+            "fontSize":12
+          }
+        ]
+      }
+    },
+
+    "tableEx":{
+      "*":{
+        "grid":[
+          {
+            "gridVertical":false,
+            "gridHorizontal":true,
+            "outlineColor":{"solid":{"color":"#DFDFDF"}}
+          }
+        ]
+      }
+    },
+
+    "slicer":{
+      "*":{
+        "background":[
+          {
+            "show":true,
+            "color":{"solid":{"color":"#FFFFFF"}}
+          }
+        ],
+
+        "selection":[
+          {
+            "color":{"solid":{"color":"#1A73B2"}}
+          }
+        ]
+      }
+    }
+  }
+}
