@@ -1,0 +1,13 @@
+payment_analytics:
+  target: dev
+
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5433
+      user: postgres
+      password: postgres
+      dbname: payment
+      schema: prod
+      threads: 4

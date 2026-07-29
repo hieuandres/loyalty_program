@@ -1,0 +1,5 @@
+Class ID,Rank_name,Loyalty Points,Max_Point,Min_Point
+1,STANDARD,1 - 999 points,999,0
+2,SILVER,1000 - 1999 points,1999,1000
+3,GOLD,2000 - 4999 points,4999,2000
+4,DIAMOND,>= 5000 points,9999999,5000
