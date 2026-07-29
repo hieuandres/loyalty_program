@@ -29,141 +29,32 @@ Trong giai đoạn quan sát, **3.358 khách hàng** đã tham gia chương trì
 
 ## 2. Cohort Size & Acquisition Mix
 
-### 2.1 Volume theo tuần
+### 2.1 Cohort theo tuần
+
+![Cohort Size](Xef3e.png)
+- **W01** là tuần launch với volume giảm đột biến (100% => 27%) và duy trì khá ổn định từ 19% đến 29% trong các week tiếp theo
 
 ![Cohort Size](chart1_cohort_size.png)
 
-| Cohort | Old | New | Total | % New |
-|--------|----:|----:|------:|------:|
-| W01 (1/1) | 604 | 122 | 726 | 16.8% |
-| W02 (8/1) | 328 | 118 | 446 | 26.5% |
-| W03 (15/1) | 181 | 71 | 252 | 28.2% |
-| W04 (22/1) | 165 | 71 | 236 | 30.1% |
-| W05 (29/1) | 142 | 52 | 194 | 26.8% |
-| W06 (5/2) | 120 | 75 | 195 | 38.5% |
-| W07 (12/2) | 172 | 102 | 274 | 37.2% |
-| W08 (19/2) | 168 | 87 | 255 | 34.1% |
-| W09 (26/2) | 99 | 86 | 185 | 46.5% |
-| W10 (5/3) | 93 | 54 | 147 | 36.7% |
-| W11 (12/3) | 61 | 85 | 146 | 58.2% |
-| W12 (19/3) | 69 | 59 | 128 | 46.1% |
-| W13 (26/3) | 103 | 71 | 174 | 40.8% |
-| **Total** | **2,305** | **1,053** | **3,358** | **31.4%** |
-
-**Observations:**
 - **W01** là tuần launch với volume đột biến (604 old) → có thể do migration / campaign đẩy mạnh KH cũ.
 - Sau W01, số lượng old giảm rõ rệt và ổn định ở mức thấp hơn.
 - Các cohort gần đây (W09–W13) có size nhỏ → độ tin cậy thống kê của retention thấp hơn.
-
-### 2.2 Tỷ trọng KH mới theo thời gian
-
-![% New Trend](chart2_pct_new_trend.png)
-
-Tỷ trọng KH mới tăng từ **~17%** (W01) lên **40–58%** ở các cohort cuối → chương trình đang chuyển dịch sang thu hút khách mới, nhưng absolute volume tổng thể đang thu hẹp.
-
+- KH mới chiếm tỉ trọng khá nhỏ so với KH cũ ở giai đoạn đầu khoảng **~17% đến 20%** tuy nhiên càng về sau thì ổn định với mức **40–58%**  do sự sụt giảm về retention của KH cũ.
 ---
 
-## 3. Retention Analysis
-
-### 3.1 Retention Curve so sánh (Weighted Average)
+### 2.2 Retention Analysis
 
 ![Retention Curve](chart3_retention_curve.png)
-
-| Weeks since join | Old (weighted) | New (weighted) | Gap (pp) |
-|------------------|---------------:|---------------:|---------:|
-| W+1 | 31.4% | 16.5% | +14.9 |
-| W+2 | 26.3% | 11.8% | +14.5 |
-| W+3 | 22.3% | 10.8% | +11.5 |
-| W+4 | 21.6% | 11.8% | +9.8 |
-| W+5 | 24.2% | 11.6% | +12.6 |
-| W+6 | 27.5% | 10.6% | +16.9 |
-| W+7 | 27.6% | 10.8% | +16.8 |
-| W+8 | 27.4% | 11.0% | +16.4 |
-| W+9 | 28.2% | 12.5% | +15.7 |
-| W+10 | 27.4% | 11.7% | +15.7 |
-
-**Pattern:**
-- **Old**: Drop mạnh 3–4 tuần đầu → sau đó **plateau / nhẹ hồi phục** quanh 25–28%.
-- **New**: Drop nhanh rồi **plateau thấp** quanh 10–12%, hầu như không recovery.
-- Khoảng cách duy trì ổn định ~15 percentage points từ W+6 trở đi.
-
-### 3.2 Week-1 Retention theo từng Cohort
-
-![W+1 Retention](chart4_w1_retention.png)
-
-| Cohort | Old W+1 | New W+1 |
-|--------|--------:|--------:|
-| W01 | **50%** | 19% |
-| W02 | 25% | 16% |
-| W03 | 27% | 21% |
-| W04 | 19% | 13% |
-| W05 | 22% | 12% |
-| W06 | 23% | 20% |
-| W07 | 20% | 18% |
-| W08 | 33% | 14% |
-| W09 | 23% | 16% |
-| W10 | 26% | 11% |
-| W11 | 30% | 18% |
-| W12 | 19% | 15% |
-| **Avg (simple)** | **26.4%** | **16.1%** |
-
-> **Lưu ý:** Cohort W01 Old có W+1 = 50% bất thường cao. Nên kiểm tra lại logic tính active / định nghĩa retention của tuần launch.
-
-### 3.3 Long-term Plateau (W+6 onwards)
-
-![Long-term Plateau](chart8_longterm_plateau.png)
-
-Từ W+6 trở đi, Old duy trì khoảng **27–28%**, New chỉ còn **~11%** → Old giữ chân tốt gấp khoảng **2.5 lần**.
-
----
-
-## 4. Cohort Heatmaps
-
-### 4.1 Old Customers (pre-2022)
-
-![Heatmap Old](chart5_heatmap_old.png)
-
-- Màu đậm hơn = retention cao hơn.
-- W01 nổi bật với retention cao xuyên suốt.
-- Các cohort sau có pattern tương đối đồng nhất: drop đầu → ổn định.
-
-### 4.2 New Customers (after 2022)
-
-![Heatmap New](chart6_heatmap_new.png)
-
-- Thang màu thấp hơn rõ rệt (max scale 25% vs 50% của Old).
-- Hầu hết ô nằm ở vùng 8–16% sau W+2.
-- Không có cohort nào của New đạt được mức plateau của Old.
-
----
-
-## 5. Insights & Business Implications
-
-### 5.1 Gap cấu trúc giữa Old và New
 
 | Aspect | Old | New | Implication |
 |--------|-----|-----|-------------|
 | W+1 Retention | 31.4% | 16.5% | New mất ~83% user sau 1 tuần |
 | Long-term (W+6+) | ~27% | ~11% | LTV proxy của New thấp hơn nhiều |
 | Recovery sau drop | Có (nhẹ) | Không | Old có core engaged user |
+→ KH cũ là xương sống của chương trình loyalty hiện tại. KH mới đang “thử rồi bỏ” với tỷ lệ cao.
 
-→ **KH cũ là xương sống** của chương trình loyalty hiện tại. KH mới đang “thử rồi bỏ” với tỷ lệ cao.
 
-### 5.2 Volume & Mix
-
-- Launch effect mạnh ở W01 → không bền vững.
-- % New tăng nhưng absolute size giảm → đang dựa nhiều hơn vào khách mới chất lượng chưa cao.
-- Cần pipeline acquisition + activation liên tục thay vì dựa vào 1 đợt push.
-
-### 5.3 Rủi ro
-
-1. Nếu không cải thiện retention của New → LTV trung bình của toàn bộ base sẽ bị kéo xuống khi tỷ trọng New tăng.
-2. Size cohort gần đây nhỏ → khó đánh giá A/B test với statistical power cao.
-3. W01 anomaly cần được clarify để tránh bias khi so sánh.
-
----
-
-## 6. Recommendations
+### 2.3 Recommendations
 
 | Priority | Action | Expected Impact |
 |----------|--------|-----------------|
@@ -173,4 +64,154 @@ Từ W+6 trở đi, Old duy trì khoảng **27–28%**, New chỉ còn **~11%** 
 | **P1** | Re-engagement campaign cho New đã churn sau W+2 | Thử recovery một phần |
 
 ---
+## 3. CLV
+### 3.1 Overview
+| Metric | Value |
+|--------|-------|
+| Unique users (Q1 2022) | **3,358** |
+| Transactions | 18,813 |
+| Total GMV (Q1 2022 fact) | ~2.29 tỷ |
+| Total Cashback | ~12.1 triệu |
+| Overall Cashback Rate | **0.53%** |
+| Old customers (pre-2022) | 2,305 users (77%) |
+| New customers (after 2022) | 1,053 users (23%) |
+
+**Rank hierarchy:** STANDARD → SILVER → GOLD → DIAMOND
+
+### 3.2 Contribution: Old vs New Customers
+
+![Old vs New Share](chart_05_old_vs_new_share.png)
+
+| Segment | Users | GMV Share | Cashback Share | Avg Orders/User | Avg GMV/User | Avg CB/User |
+|---------|-------|-----------|----------------|-----------------|--------------|-------------|
+| Old (pre-2022) | 77% | ~80% | ~77% | **6.7** | ~789k | ~4.0k |
+| New (after 2022) | 23% | ~20% | ~23% | **3.2** | ~444k | ~2.7k |
+
+![Avg Metrics per User](chart_07_avg_metrics_user.png)
+
+**Insight:** KH cũ có LTV cao hơn rõ rệt. Chi phí CB trên KH mới gần tương đương tỷ lệ với GMV, nhưng retention có xu hướng giảm → có thể ROI kém hơn trong tương lai.
+
+---
+    
+### 3.3 Cashback Cost 
+
+### 3.3.1 By Rank
+
+![Cashback by Rank](chart_03_cashback_by_rank.png)
+
+| Rank | CB Rate | Total Cashback | Insight |
+|------|---------|----------------|---------|
+| STANDARD | ~0.00% | rất thấp | Gần như không nhận CB |
+| SILVER | ~0.33% | trung bình | Bắt đầu có CB |
+| GOLD | **~1.06%** | cao | Nguồn chi phí lớn |
+| DIAMOND | **~1.61%** | rất cao | Chi phí cao nhất trên mỗi GMV |
+
+→ **Hơn 80% chi phí cashback đến từ GOLD + DIAMOND**.
+
+### 3.3.2 By Service Group
+
+![CB Rate by Service](chart_06_cb_rate_service.png)
+
+| Service Group | CB Rate | Note |
+|---------------|---------|------|
+| cvs | **~1.50%** | Cao nhất |
+| data | **~1.42%** | Cao |
+| Offline Beverage | ~0.57% | |
+| marketplace | ~0.47% | GMV lớn nhưng rate thấp |
+| supermarket | ~0.12% | Rất thấp |
+| Coffee chains | ~0% | |
+
+---
+
+### 3.4 Rank Distribution
+
+![Rank Distribution](chart_08_rank_distribution.png)
+
+- STANDARD chiếm đa số ở cả Old và New.
+- New customers có tỷ lệ DIAMOND khá cao (có thể do một số user chi tiêu lớn ngay từ đầu).
+- Cơ hội lớn: đẩy STANDARD → SILVER để tăng engagement mà chưa phải trả CB cao.
+
+---
+
+### 3.5. GMV Trend Context (2021 – Q1 2022)
+
+![GMV Monthly Trend](chart_04_gmv_monthly_trend.png)
+
+- GMV tăng mạnh từ giữa 2021, đặc biệt H2/2021.
+- Q1/2022 tiếp tục duy trì mức cao (Jan đặc biệt mạnh).
+- Loyalty launch đi kèm tăng trưởng volume → program đang hỗ trợ growth, nhưng cần kiểm soát cost.
+
+---
+
+## 8. Key Insights Summary
+
+
+1. **Chi phí CB** bị kéo mạnh bởi rank GOLD/DIAMOND và category cvs/data.
+2. KH cũ là “xương sống” về GMV và ổn định hơn.
+3. STANDARD chiếm số lượng lớn nhưng gần như không nhận benefit → cơ hội activation rẻ.
+4. Marketplace & supermarket đóng góp GMV lớn nhưng CB rate thấp → nên dùng points/voucher thay vì pure cashback.
+
+---
+
+## 9. Recommendations for Marketing
+
+### 9.1 Tăng Retention hàng tháng
+
+| Priority | Action | Expected Impact |
+|----------|--------|-----------------|
+| High | **Activation campaign 7–14 ngày** cho cohort mới (bonus points/voucher nếu mua lần 2) | Nâng W+1 retention lên 30–35% |
+| High | Segment campaign theo rank: “nâng rank” cho STANDARD, “giữ rank” cho SILVER+ | Tăng frequency |
+| Medium | Trigger win-back sau 14/21 ngày không mua (personalized theo service ưa thích) | Giảm churn |
+
+**KPI đề xuất theo dõi:**
+- Retention W+1 / W+4 / W+8 theo cohort & new/old
+- % users nâng rank mỗi tháng
+- LTV 30/60/90 ngày của cohort mới
+- Cashback cost / GMV (overall & by rank)
+
+### 9.2 Category Strategy
+- **Ưu tiên frequency:** cvs + data (đã có CB rate cao + thói quen mua lặp).
+- **Marketplace / Supermarket:** dùng points multiplier hoặc free-shipping voucher thay vì cashback lớn.
+- Coffee chains: hiện CB gần 0 → có thể dùng làm “entry benefit” rẻ.
+
+---
+
+## 10. Loyalty Scheme Optimization Proposals
+*(Mục tiêu: giảm cashback cost, giữ GMV growth, tăng retention)*
+
+### A. Points Earn Rate (đề xuất điều chỉnh)
+
+| Rank | Current (ước lượng) | Proposed | Note |
+|------|---------------------|----------|------|
+| STANDARD | thấp | 0.5–1.0x | Khuyến khích lên rank |
+| SILVER | trung bình | 1.0–1.5x | |
+| GOLD | cao | 1.5x (chỉ category ưu tiên) | Giảm trên marketplace |
+| DIAMOND | rất cao | 1.5–2.0x có điều kiện | Cap + category restriction |
+
+- Thêm **bonus points** cho lần mua thứ 2–3 trong 14 ngày (activation).
+- Cap points trên marketplace/supermarket để giảm abuse.
+
+### B. Cashback / Benefits
+
+1. **Chuyển một phần value** từ cash → **points có hạn sử dụng** hoặc voucher category-specific.
+2. Cashback chỉ unlock khi:
+   - Đạt rank tối thiểu (SILVER+), **và**
+   - Có ≥ 2–3 orders trong tháng.
+3. Soften GOLD/DIAMOND:
+   - Giảm % CB xuống ~0.7–0.9%, hoặc
+   - Mix: 60–70% cash + 30–40% voucher/points.
+4. STANDARD: gần như không cashback → dùng points + small benefit để khuyến khích progression.
+5. Thêm **monthly cashback cap** theo rank (siết hơn mức 10k hiện tại nếu cần).
+
+### C. Rank Progression & Retention Mechanic
+- Làm rõ điều kiện lên/xuống rank + reward khi **giữ rank liên tục 2–3 tháng**.
+- Win-back offer chỉ dùng points/voucher (không dùng cashback lớn).
+- “Challenge” nhỏ hàng tháng (mua X orders → bonus points).
+
+### D. Ước tính tác động
+- Giảm CB rate GOLD/DIAMOND xuống ~0.7–0.9% + chuyển 30–40% value sang points/voucher có điều kiện → **có thể cắt 20–35% chi phí cashback**.
+- Budget tiết kiệm được chuyển sang **activation cohort mới** → ROI cao hơn vì cải thiện retention ngay từ đầu.
+
+---
+
 
