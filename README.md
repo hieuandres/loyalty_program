@@ -9,6 +9,9 @@
 
 This project demonstrates an end-to-end analytics engineering workflow using **dbt** and **PostgreSQL**. Raw transactional and reference datasets are loaded into PostgreSQL as seed tables, transformed into staging models, and then modeled into analytical dimensions and facts following data warehousing best practices.
 
+> 📊 **Phân tích chi tiết:**  
+> [Loyalty Cohort Retention Report](Analytics/Loyalty_Cohort_Retention_Report.md)
+
 ## Tech Stack
 
 * **dbt Core**
@@ -43,26 +46,33 @@ payment-analytics/
 
 ## Data Flow
 
-```text
-CSV Files (Seeds)
-        │
-        ▼
-PostgreSQL
-        │
-        ▼
-dbt Seeds
+Source Tables
+──────────────────────────────
+Transactions
+Merchant
+Loyalty Points
+Loyalty Class
+Loyalty Benefits
         │
         ▼
 Staging Models
+──────────────────────────────
+stg_transactions
+stg_merchants
+stg_loyalty_points
+stg_loyalty_class
+stg_loyalty_benefits
         │
         ▼
 Mart Models
-        │
-        ▼
-Analytics & Reporting
-```
+──────────────────────────────
+fact_transaction
+fact_loyalty_ranking
+fact_cashback
+fact_retention
+dim_date
+dim_merchant
 
----
 
 ## Getting Started
 
@@ -127,49 +137,6 @@ dbt build
 | `dbt test`          | Execute tests                                        |
 | `dbt docs generate` | Generate documentation                               |
 | `dbt docs serve`    | Launch dbt documentation                             |
-
----
-
-## Data Model
-
-### Staging Layer
-
-The staging layer standardizes raw data by:
-
-* Renaming columns
-* Cleaning string values
-* Converting data types
-* Removing unnecessary fields
-
-Example models:
-
-* `stg_transaction`
-* `stg_merchants`
-* `stg_class`
-* `stg_loyalty_points`
-* `stg_loyalty_benefits`
-
----
-
-### Mart Layer
-
-The mart layer creates business-ready datasets for reporting and analytics.
-
-Example models:
-
-* `dim_loyalty_point`
-* Additional fact and dimension models
-
----
-
-## Features
-
-* Modular ELT pipeline with dbt
-* Reusable SQL transformations
-* Dockerized development environment
-* PostgreSQL data warehouse
-* Layered data modeling (Staging → Mart)
-* Version controlled with Git
 
 ---
 
